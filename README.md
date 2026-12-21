@@ -7,7 +7,7 @@
 | 1 | Kennai Imane |
 | 2 | Achour Wafa |
 | 3 | Kerrouche Dina |
-| 4 | Merzouk Siham |
+| 4 | MerzouK Siham |
 
 ## Présentation du projet
 
@@ -23,7 +23,7 @@ Ce projet Big Data consiste à analyser les avis clients Amazon afin d'évaluer 
 - **Nombre de métadonnées produits :** 94 327
 - **Période :** 23 octobre 2000 – 12 septembre 2023
 
-Les fichiers de données doivent être placés dans le dossier `data/`. Ce dossier n'est pas destiné à être publié sur GitHub.
+Les fichiers de données doivent être placés dans le dossier `data/`. Ce dossier n'est pas publié sur GitHub en raison de sa taille.
 
 ## Technologies utilisées
 
@@ -38,21 +38,25 @@ Les fichiers de données doivent être placés dans le dossier `data/`. Ce dossi
 ## Structure du projet
 
 ```text
-Amazon-Reviews-Group-1/
+BigData_M2_Groupe01_Amazon_Reviews_Analytics/
 │
 ├── README.md
-├── data/
-│   ├── Appliances.jsonl
-│   └── meta_Appliances.jsonl
-│
+├── Rapport_Groupe1.md
 ├── notebooks/
 │   └── Amazon_Reviews_Group1.ipynb
 │
-├── src/
-│
 └── output/
     ├── figures/
+    │   ├── graphique_1_volume_mensuel.png
+    │   ├── graphique_2_volume_mensuel.png
+    │   ├── graphique_3_avis_negatifs.png
+    │   ├── monthly_average_rating.png
+    │   └── monthly_negative_reviews.png
+    │
     └── screenshots/
+        ├── spark_jobs.png
+        ├── spark_stages.png
+        └── spark_storage.png
 ```
 
 ## Travaux réalisés
@@ -76,6 +80,34 @@ Amazon-Reviews-Group-1/
 - **Pourcentage d'avis négatifs :** 15,48 %.
 - **Pourcentage d'avis positifs :** 79,63 %.
 - Le format Parquet a permis une lecture nettement plus rapide lors de l'expérimentation réalisée.
+
+## Visualisations
+
+### Volume mensuel des avis
+
+![Volume mensuel](output/figures/graphique_1_volume_mensuel.png)
+
+### Deuxième graphique
+
+![Deuxième graphique](output/figures/graphique_2_volume_mensuel.png)
+
+### Évolution des avis négatifs
+
+![Avis négatifs](output/figures/graphique_3_avis_negatifs.png)
+
+### Évolution mensuelle de la note moyenne
+
+![Note moyenne](output/figures/monthly_average_rating.png)
+
+### Évolution mensuelle des avis négatifs
+
+![Avis négatifs mensuels](output/figures/monthly_negative_reviews.png)
+
+## Captures d'écran Spark UI
+
+- **Jobs :** `output/screenshots/spark_jobs.png`
+- **Stages :** `output/screenshots/spark_stages.png`
+- **Storage :** `output/screenshots/spark_storage.png`
 
 ## Exécution
 
